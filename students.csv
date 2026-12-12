@@ -1,0 +1,11 @@
+student_id,name,age,course,score,fee_paid
+101,Ada,21,Python,85,35000.50
+102,Bola,19,Python,72,28000.00
+103,Chidi,23,Data Analysis,91,42000.75
+104,Dami,20,Python,58,30000.00
+105,Emeka,24,Data Analysis,67,45000.25
+106,Fatima,22,Python,78,32000.00
+107,Grace,18,Python,49,25000.50
+108,Hassan,25,Data Analysis,94,48000.00
+109,Ife,21,Python,63,31500.75
+110,Joy,20,Data Analysis,88,40000.00
